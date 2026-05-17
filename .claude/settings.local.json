@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(where node *)",
+      "Bash(python main.py)",
+      "Bash(pip install *)"
+    ]
+  }
+}
